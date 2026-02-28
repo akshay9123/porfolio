@@ -1,0 +1,16 @@
+/* Agar aap Tailwind v4 pe hain toh yeh import chahiye */
+@import "tailwindcss";
+
+/* Agar aap Tailwind v3 pe hain toh yeh teeno lagenge (don't worry dono rakhne se koi dikkat nahi) */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #030712; /* Jet Black Dark Theme */
+    color: #cbd5e1; /* Slate 300 equivalent in pure CSS */
+    margin: 0;
+    padding: 0;
+  }
+}
